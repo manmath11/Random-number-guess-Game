@@ -1,70 +1,113 @@
-Guess the Number Game in Java 🎯
+# 🎯 Guess the Number Game — Java (OOP Project)
 
-A simple and fun console-based Java game where the user tries to guess a randomly generated number between 1 and 100. Perfect for beginners to practice Java basics, OOP, and user input handling.
+## 🚀 Project Overview
 
-Table of Contents
-Overview
-Features
-How to Play
-Code Structure
-Technologies Used
-Screenshot
-Contributing
-Author
-Overview
+A console-based interactive game developed in **Java** where the system generates a random number and the user attempts to guess it.
 
-This game generates a random number between 1 and 100, and the player has to guess it. After each guess, the game gives a hint if the number is too high or too low. The game ends when the player guesses the correct number.
+This project demonstrates strong fundamentals of **Object-Oriented Programming (OOP)** and clean code structure, making it a great beginner-to-intermediate level project.
 
-It's an excellent exercise for learning Java, constructors, methods, and loops.
+---
 
-Features
-Random number generation (1–100)
-Counts the number of attempts
-Gives hints for each guess (too high / too low)
-Simple console interface
-Uses Object-Oriented Programming (OOP) principles
-How to Play
+## ✨ Key Highlights
 
-Clone the repository:
+* 🎲 Random number generation using Java's `Random` class
+* 🧠 Intelligent hints system (Too High / Too Low)
+* 🔁 Continuous gameplay loop until correct guess
+* 📊 Tracks number of attempts
+* 🧩 Modular design using classes and methods
 
-git clone https://github.com/your-username/guess-the-number-java.git
+---
 
-Navigate to the project folder:
+## 🏗️ Tech Stack
 
-cd guess-the-number-java
+* **Language:** Java
+* **Concepts Used:**
 
-Compile the code:
+  * Object-Oriented Programming (OOP)
+  * Encapsulation
+  * Constructors
+  * Control Flow (Loops & Conditions)
+* **Libraries:**
 
-Random-number-guess-Game.java
+  * `java.util.Scanner`
+  * `java.util.Random`
 
+---
 
-Run the game:
+## 🎮 Gameplay Flow
 
-Random-number-guess-Game
+1. The system generates a random number between **1 and 100**
+2. User enters a guess via console
+3. Program responds with:
 
-Follow the prompts and try to guess the number.
-Code Structure
-Game class: Handles number generation, user input, and guess validation.
-Exercise3 class: Contains the main method to run the game and interact with the user.
+   * 📉 *Too Low*
+   * 📈 *Too High*
+4. Game continues until the correct number is guessed
+5. Total attempts are displayed at the end
 
-Technologies Used:-
-Java SE
-Console input/output
-Random number generation
-Basic OOP concepts
+---
 
-output will looks like:-
+## 📸 Sample Run
+
+```
 Welcome to Guess the Number Game!
-Enter your guess: 50
+
+Enter your guess: 40  
 Too low! Try again.
-Enter your guess: 75
+
+Enter your guess: 70  
 Too high! Try again.
-Enter your guess: 63
+
+Enter your guess: 55  
 Congratulations! You guessed the correct number.
+
 You guessed the number in 3 attempts.
+```
 
-Contributing:-
-Feel free to fork this repo, add new features, or improve the game. Pull requests are always welcome!
+---
 
-Author:-
-Manmath Gopanpalle – Sharpening my Java skills and exploring OOP through fun projects.
+## 📁 Project Structure
+
+```
+├── Game.java          # Contains game logic
+├── Exercise3.java     # Main class (entry point)
+```
+
+---
+
+## 🧠 Concepts Demonstrated
+
+* ✔ Class & Object Design
+* ✔ Constructor Usage
+* ✔ Method Abstraction
+* ✔ Data Encapsulation
+* ✔ Looping & Decision Making
+
+---
+
+## 🔥 Future Enhancements
+
+* 🎯 Difficulty Levels (Easy / Medium / Hard)
+* ⏳ Limited Attempts Mode
+* 🔁 Replay Option
+* 🖥️ GUI Version using Java Swing
+* 🏆 Score Tracking System
+
+---
+
+## 📌 Why This Project?
+
+This project was built while strengthening **core Java fundamentals** and practicing real-world problem solving using OOP principles.
+
+---
+
+## 👨‍💻 Author
+
+**Manmath Gopanpalle**
+🚀 Passionate about Backend Development & Problem Solving
+
+---
+
+## ⭐ Show Your Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
