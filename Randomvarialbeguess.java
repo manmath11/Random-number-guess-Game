@@ -40,7 +40,7 @@ class Game {
     }
 }
 
-public class Exercise3 {
+public class Random-number-guess-Game {
     public static void main(String[] args) {
         Game game = new Game();
         boolean correct = false;
